@@ -19,10 +19,10 @@ This project was created by converting a Figma-based landing page design into a 
 ## Screenshots
 
 ### Homepage
-![Homepage](./screenshots/homepage.png)
+<img src="./screenshots/homepage.png" alt="Homepage" width="700">
 
 ### Sections View
-![Sections View](./screenshots/section-view.png)
+<img src="./screenshots/section-view.png" alt="Section View" width="700">
 
 
 ## Purpose
