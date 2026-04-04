@@ -16,6 +16,15 @@ This project was created by converting a Figma-based landing page design into a 
 - User-friendly visual presentation
 - Design-to-code implementation practice
 
+## Screenshots
+
+### Homepage
+![Homepage](./screenshots/homepage.png)
+
+### Sections View
+![Sections View](./screenshots/section-view.png)
+
+
 ## Purpose
 The purpose of this project is to improve my frontend development skills by translating a design into a structured and visually consistent webpage.
 
